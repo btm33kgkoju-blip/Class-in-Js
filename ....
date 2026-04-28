@@ -1,0 +1,27 @@
+
+<html>
+  <body>
+        <h2>Age telling</h2>
+        <p id="m1"></p>
+        <p id="m2"></p>
+    <script>
+    class man {
+   constructor(name, year) {
+   this.name = name;
+   this.year = year;
+   }
+      age() {
+       let date = new Date();
+      return date.getFullYear() - this.year;
+   }
+ }
+           const m1 = new man("Arsh", 2006);
+           document.getElementById("m1").innerHTML =
+           "My name is " + m1.name + ". I was born in " + m1.year + ". My age is " + m1.age();
+           
+            const m2 = new man("Tob", 2012);
+            document.getElementById("m2").innerHTML =
+            "My name is " + m2.name + ". I was born in " + m2.year + ". And my age is " + m2.age();
+      </script>
+</body>
+</html>
